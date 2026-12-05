@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0d12">
+  <meta name="description" content="Bagi pemain Mobile Legends ke dalam tim berisi lima role dan umumkan roster di panggung.">
+  <title>MLBB Team Randomizer</title>
+  <link rel="icon" href="assets/images/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/barlow-condensed.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/announcement.css">
+  <script type="module" src="assets/js/app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <div class="brand">
+        <img src="assets/images/mark.svg" width="38" height="38" alt="">
+        <span>MLBB <strong>RANDOMIZER</strong></span>
+      </div>
+      <span class="privacy"><svg class="icon" aria-hidden="true"><use href="assets/images/interface.svg#lock-keyhole"></use></svg> Data lokal</span>
+    </div>
+  </header>
+
+  <main class="shell" id="main">
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="hero-art" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> MOBILE LEGENDS: BANG BANG</p>
+        <h1 id="hero-title">MLBB TEAM<br><em>RANDOMIZER</em></h1>
+        <p>Bagi pemain ke dalam tim berisi lima role, lalu umumkan roster dengan gaya panggung esports.</p>
+      </div>
+    </section>
+    <ol id="steps" class="steps" aria-label="Tahapan pengundian"></ol>
+    <div id="view"></div>
+    <noscript><p class="feedback error">Aktifkan JavaScript untuk menggunakan pengundian tim.</p></noscript>
+  </main>
+
+  <footer class="site-footer shell">
+    <span>MLBB Team Randomizer</span>
+    <span>Proyek komunitas independen · <a href="credits.html">Kredit aset</a></span>
+  </footer>
+  <p id="toast" class="toast" role="status" hidden></p>
+
+  <dialog id="confirmation" aria-labelledby="confirm-title" aria-describedby="confirm-message">
+    <form method="dialog">
+      <h2 id="confirm-title"></h2>
+      <p id="confirm-message"></p>
+      <div class="actions">
+        <button value="cancel" class="button secondary" autofocus>Batal</button>
+        <button value="confirm" class="button primary" id="confirm-action"></button>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>
